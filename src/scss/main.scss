@@ -1,0 +1,36 @@
+// Abstracts — variables must load before Bootstrap
+@import "abstracts/variables";
+
+// Bootstrap (resolved via includePaths: node_modules in gulpfile)
+@import "bootstrap/scss/bootstrap";
+
+// Abstracts — mixins load after Bootstrap so they can extend it
+@import "abstracts/mixins";
+
+// Layout
+@import "layout/global";
+
+// Utilities
+@import "utilities/animation";
+@import "utilities/background";
+@import "utilities/display";
+@import "utilities/text";
+@import "utilities/border";
+@import "utilities/progress";
+@import "utilities/rotate";
+
+// Navigation
+@import "layout/navs/global";
+@import "layout/navs/sidebar";
+@import "layout/navs/topbar";
+
+// Components
+@import "components/dropdowns";
+@import "components/buttons";
+@import "components/cards";
+@import "components/charts";
+@import "components/footer";
+
+// Pages
+@import "pages/login";
+@import "pages/error";
